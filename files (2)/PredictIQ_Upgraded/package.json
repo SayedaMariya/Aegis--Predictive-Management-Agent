@@ -2,11 +2,12 @@
   "name": "malendau-hackathon",
   "version": "1.0.0",
   "description": "Predictive Maintenance AI Agent — Hack Malendau 2026",
-  "main": "server.js",
+  "main": "start.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node start.js",
+    "server": "node server.js",
     "agent": "node agent.js",
-    "dev": "node server.js & sleep 3 && node agent.js"
+    "dev": "node start.js"
   },
   "keywords": [],
   "author": "",
