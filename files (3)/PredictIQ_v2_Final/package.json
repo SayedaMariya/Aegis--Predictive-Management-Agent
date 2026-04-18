@@ -1,0 +1,31 @@
+{
+  "name": "predictiq",
+  "version": "2.0.0",
+  "description": "PredictIQ — Real-time Predictive Maintenance Platform · Hack Malendau 2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "agent": "node agent.js",
+    "full": "node server.js & sleep 3 && node agent.js",
+    "test:email": "node -e \"require('./notifications').email({id:'T1',machine_id:'CNC_01',slot:new Date().toISOString(),technician:'Test'}).then(console.log)\"",
+    "test:whatsapp": "node -e \"require('./notifications').whatsapp('CNC_01',{id:'T1',issue:'Test',priority:'High'},85).then(console.log)\""
+  },
+  "keywords": ["predictive-maintenance", "iot", "anomaly-detection", "real-time"],
+  "author": "Hack Malendau 2026",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "eventsource": "^2.0.2",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^6.9.4"
+  },
+  "optionalDependencies": {
+    "twilio": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "typescript": "5.4"
+  }
+}
